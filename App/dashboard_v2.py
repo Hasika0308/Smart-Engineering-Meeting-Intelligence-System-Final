@@ -346,7 +346,13 @@ EXPANDERS
 # PROJECT PATHS
 # =====================================================
 
-BASE_FOLDER = r"C:\Users\91900\Desktop\PROJECT\Code"
+import os
+
+BASE_FOLDER = os.path.dirname(
+    os.path.dirname(
+        os.path.abspath(__file__)
+    )
+)
 
 APP_FOLDER = os.path.join(BASE_FOLDER,"App")
 
