@@ -1,0 +1,4 @@
+- Poor audio quality may affect transcription accuracy
+- Dependency on external AI APIs may cause temporary service interruptions
+- Large audio recordings may increase processing time
+- Incorrection action item assignment if speaker context is unclear

@@ -1,0 +1,12 @@
+- Owner: Food job
+- Task: Complete final dashboard testing and validation activities
+- Deadline: Today evening
+- Owner: Carthic
+- Task: Verify the PDF generation functionality and ensure all reports are generated correctly
+- Deadline: Before tomorrow
+- Owner: Team
+- Task: Complete the documentation and GitHub repository setup
+- Deadline: Before Friday
+- Owner: Team
+- Task: Complete all testing activities
+- Deadline: By this week
